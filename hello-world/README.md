@@ -1,16 +1,91 @@
-# React + Vite
+# ReactJS - Hello World
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A basic React application that displays the text **"Hello, World!"** on the screen.
 
-Currently, two official plugins are available:
+## Problem Statement
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Develop a basic "Hello World" React application.
 
-## React Compiler
+## Problem Description
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Create a simple React application that displays the text "Hello, World!" on the screen.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/) (build tool and dev server)
+
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) v18 or later
+- npm (comes with Node.js)
+
+## Getting Started
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <your-repository-url>
+   cd hello-world
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Open the app**
+
+   Visit the local URL shown in the terminal (usually `http://localhost:5173`).
+
+## Expected Output
+
+The browser displays:
+
+```
+Hello, World!
+```
+
+## Project Structure
+
+```
+hello-world/
+├── public/
+├── src/
+│   ├── App.jsx      # Main component that renders "Hello, World!"
+│   └── main.jsx     # Entry point that mounts the app
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Available Scripts
+
+| Command           | Description                          |
+| ----------------- | ------------------------------------ |
+| `npm run dev`     | Start the development server         |
+| `npm run build`   | Create a production build            |
+| `npm run preview` | Preview the production build locally |
+
+## Code Overview
+
+`src/App.jsx`
+
+```jsx
+function App() {
+  return (
+    <div>
+      <h1>Hello, World!</h1>
+    </div>
+  );
+}
+
+export default App;
+```
